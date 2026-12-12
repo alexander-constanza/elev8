@@ -100,7 +100,7 @@ Mono input
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/gregormcw/elev8.git
+   git clone https://github.com/alexander-constanza/elev8.git
    cd elev8
    ```
 
@@ -153,9 +153,3 @@ elev8/
 - Gardner, W. G., & Martin, K. D. (1994). *HRTF Measurements of a KEMAR Dummy-Head Microphone.* MIT Media Lab Perceptual Computing Technical Report #280.
 - JUCE Framework — https://juce.com
 - Smith, J. O. (2010). *Physical Audio Signal Processing.* W3K Publishing. https://ccrma.stanford.edu/~jos/pasp/
-
----
-
-## Author
-
-Gregor McWilliam — [gregormcw.com](https://gregormcw.com) · [g@gregormcw.com](mailto:g@gregormcw.com)

@@ -2,8 +2,7 @@
 
 <JUCERPROJECT id="g1gCNI" name="ELEV8" projectType="audioplug" useAppConfig="0"
               addUsingNamespaceToJuceHeader="0" displaySplashScreen="1" jucerFormatVersion="1"
-              companyName="McW" companyCopyright="Gregor McWilliam 2021" companyWebsite="https://gregormcw.com"
-              companyEmail="g@gregormcw.com">
+              companyName="ELEV8" companyCopyright="ELEV8 2021" companyWebsite="">
   <MAINGROUP id="OzZRYz" name="ELEV8">
     <GROUP id="{06C29A5F-542C-A3CC-2A46-19C3EE1B9A21}" name="Source">
       <FILE id="lRHlZu" name="PluginProcessor.cpp" compile="1" resource="0"
